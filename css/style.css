@@ -141,7 +141,6 @@ a {
 .features {
     display: flex;
     justify-content: center;
-    align-items: stretch;
     gap: 2rem;
     padding: 3rem 2rem;
     max-width: 1100px;
@@ -150,13 +149,12 @@ a {
 }
 
 .feature {
-    box-sizing: border-box;
-    background-color: #fff;
-    padding: 2rem 1.6rem;
+    background-color: white;
+    padding: 2rem;
     border-radius: 10px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
     width: 300px;
-    min-height: 280px;
+    min-height: 260px;
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -164,21 +162,19 @@ a {
 }
 
 .feature h2 {
-    margin: 0 0 1rem;
+    margin-bottom: 1rem;
     color: #0a9396;
-    line-height: 1.35;
 }
 
+/* Mantém as descrições separadas dos botões e alinha as ações. */
 .feature p {
-    flex: 1 0 auto;
-    margin: 0 0 1.5rem;
-    line-height: 1.7;
+    flex: 1;
+    margin-bottom: 1.25rem;
 }
 
 .feature .btn {
-    position: static;
     display: inline-block;
-    margin: auto 0 0;
+    margin-top: auto;
     flex-shrink: 0;
 }
 
@@ -400,19 +396,69 @@ footer.footer {
   #mobile-menu-fab { display: none !important; }
 }
 
+/* Correção definitiva do alinhamento dos cards da Home */
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
 
-/* Ajustes dos cards da Home */
-@media (max-width: 768px) {
+.features .feature {
+    width: auto;
+    min-width: 0;
+    min-height: 280px;
+    height: 100%;
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.features .feature h2 {
+    width: 100%;
+    margin: 0 0 1rem;
+    line-height: 1.35;
+}
+
+.features .feature p {
+    width: 100%;
+    flex: 1 0 auto;
+    margin: 0 0 1.5rem;
+    line-height: 1.7;
+}
+
+.features .feature > .btn {
+    position: static !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto 0 0 !important;
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+@media (max-width: 900px) {
     .features {
-        flex-direction: column;
-        align-items: center;
-        gap: 1.5rem;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .features {
+        grid-template-columns: 1fr;
         padding: 2rem 1rem;
+        gap: 1.25rem;
     }
 
-    .feature {
+    .features .feature {
         width: 100%;
-        max-width: 400px;
+        max-width: 420px;
         min-height: 250px;
+        margin: 0 auto;
     }
 }
