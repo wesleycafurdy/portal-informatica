@@ -5,15 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Portal de Informática - Cursos</title>
   <link rel="stylesheet" href="css/cursos.css" />
+  <link rel="stylesheet" href="css/areas.css" />
 </head>
 <body>
   <header class="header">
-    <nav class="nav">
+    <nav class="nav" aria-label="Navegação principal">
       <a href="index.html" class="logo">Portal Informática</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
       <ul class="menu">
         <li><a href="index.html">Home</a></li>
         <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="cursos.html" class="active">Cursos</a></li>
+        <li><a href="cursos.html" class="active" aria-current="page">Informática</a></li>
+        <li><a href="qa.html">QA</a></li>
+        <li><a href="dev.html">DEV</a></li>
         <li><a href="contato.html">Contato</a></li>
       </ul>
     </nav>
@@ -21,78 +25,82 @@
 
   <section class="hero">
     <h1>Cursos de Informática</h1>
-    <p>Escolha abaixo entre cursos básicos, intermediários ou avançados para aprimorar suas habilidades digitais.</p>
+    <p>Aprenda a utilizar ferramentas importantes para o dia a dia, estudos e trabalho. Escolha seu nível e avance no seu ritmo.</p>
   </section>
 
   <main class="content">
-    <div class="tabs">
-      <button class="tab-button active" onclick="showTab('basico')">Básico</button>
-      <button class="tab-button" onclick="showTab('intermediario')">Intermediário</button>
-      <button class="tab-button" onclick="showTab('avancado')">Avançado</button>
+    <section class="learning-intro informatica-intro" aria-labelledby="info-intro-title">
+      <div class="learning-copy">
+        <span class="section-kicker">Tecnologia no dia a dia</span>
+        <h2 id="info-intro-title">Informática: habilidades para estudar, trabalhar e resolver tarefas</h2>
+        <p>Informática é o conjunto de conhecimentos que permite usar computadores, programas e serviços digitais com autonomia. Saber criar um documento, organizar uma planilha, preparar uma apresentação ou compartilhar arquivos são habilidades úteis em praticamente qualquer área profissional.</p>
+        <p>Esta trilha foi pensada para quem quer aprender desde o começo ou melhorar o uso de ferramentas como <strong>Word, Excel e PowerPoint</strong>. Você pode estudar no seu ritmo e escolher o nível mais adequado à sua experiência.</p>
+      </div>
+      <aside class="learning-highlight"><h3>O que você vai aprender</h3><ul><li><strong>Word:</strong> criar e formatar documentos</li><li><strong>Excel:</strong> organizar dados, fórmulas e gráficos</li><li><strong>PowerPoint:</strong> montar apresentações</li><li><strong>Ferramentas digitais:</strong> e-mail, nuvem e organização</li></ul></aside>
+    </section>
+    <div class="learning-subtitle"><h2>Qual nível escolher?</h2><p>Se estiver em dúvida, comece pelo básico. Não é necessário concluir tudo de uma vez: avance conforme ganhar confiança.</p></div>
+    <div class="learning-steps"><article><span>01</span><h3>Básico</h3><p>Primeiro contato com os programas, criação de arquivos e funções essenciais.</p></article><article><span>02</span><h3>Intermediário</h3><p>Mais recursos, formatação, funções e produtividade nas tarefas do dia a dia.</p></article><article><span>03</span><h3>Avançado</h3><p>Recursos mais completos para análise, documentos e apresentações profissionais.</p></article></div>
+    <div class="tabs" role="tablist" aria-label="Nível dos cursos">
+      <button class="tab-button active" type="button" role="tab" aria-selected="true" onclick="showTab('basico', this)">Básico</button>
+      <button class="tab-button" type="button" role="tab" aria-selected="false" onclick="showTab('intermediario', this)">Intermediário</button>
+      <button class="tab-button" type="button" role="tab" aria-selected="false" onclick="showTab('avancado', this)">Avançado</button>
     </div>
 
-    <div id="basico" class="tab-content active">
+    <div id="basico" class="tab-content active" role="tabpanel">
+      <h2>Comece pelo essencial</h2>
+      <p>Conheça os principais programas de escritório e aprenda a criar documentos, planilhas e apresentações.</p>
       <ul class="course-list">
-        <li><a href="https://www.ev.org.br/cursos/microsoft-excel-2016-basico" target="_blank">Microsoft Excel 2016 - Básico</a></li>
-        <li><a href="https://www.ev.org.br/cursos/microsoft-word-2016-basico" target="_blank">Microsoft Word 2016 - Básico</a></li>
-        <li><a href="https://www.ev.org.br/cursos/microsoft-powerpoint-2016-basico" target="_blank">Microsoft PowerPoint 2016 - Básico</a></li>
-        <li><a href="https://www.ev.org.br/cursos/introducao-a-analise-de-dados-microsoft-power-bi" target="_blank">Introdução à Análise de Dados - Microsoft Power BI</a></li>
+        <li><a href="https://www.ev.org.br/cursos/microsoft-excel-2016-basico" target="_blank" rel="noopener noreferrer">Microsoft Excel 2016 – Básico</a><span><strong>15 horas · Fundação Bradesco</strong><br>Aprenda a organizar planilhas, formatar células, utilizar fórmulas e funções básicas e criar gráficos. Curso gratuito com certificado após aprovação.</span></li>
+        <li><a href="https://www.ev.org.br/cursos/microsoft-word-2016-basico" target="_blank" rel="noopener noreferrer">Microsoft Word 2016 – Básico</a><span><strong>9 horas · Fundação Bradesco</strong><br>Aprenda a criar, editar, salvar e formatar documentos, trabalhar com textos e utilizar recursos essenciais do editor. Curso gratuito com certificado após aprovação.</span></li>
+        <li><a href="https://www.ev.org.br/cursos/microsoft-powerpoint-2016-basico" target="_blank" rel="noopener noreferrer">Microsoft PowerPoint 2016 – Básico</a><span><strong>8 horas · Fundação Bradesco</strong><br>Crie apresentações, organize slides, insira imagens e elementos gráficos e utilize animações e transições. Curso gratuito com certificado após aprovação.</span></li>
+        <li><a href="https://www.ev.org.br/cursos/microsoft-office-365-conhecendo-o-outlook" target="_blank" rel="noopener noreferrer">Microsoft Office 365 – Conhecendo o Outlook</a><span><strong>1 hora · Fundação Bradesco</strong><br>Aprenda a enviar, responder, pesquisar e organizar e-mails. Certificado de participação após realizar o quiz.</span></li>
+        <li><a href="https://www.ev.org.br/cursos/microsoft-office-365-conhecendo-o-onedrive" target="_blank" rel="noopener noreferrer">Microsoft Office 365 – Conhecendo o OneDrive</a><span><strong>1 hora · Fundação Bradesco</strong><br>Conheça o armazenamento em nuvem, aprenda a salvar, editar e compartilhar arquivos. Certificado de participação após realizar o quiz.</span></li>
+        <li><a href="https://www.ev.org.br/cursos/microsoft-office-365-conhecendo-o-onenote" target="_blank" rel="noopener noreferrer">Microsoft Office 365 – Conhecendo o OneNote</a><span><strong>1 hora · Fundação Bradesco</strong><br>Aprenda a utilizar um bloco de anotações digital para registrar e organizar informações. Certificado de participação após realizar o quiz.</span></li>
+        <li><a href="https://www.ev.org.br/cursos/excel-na-pratica" target="_blank" rel="noopener noreferrer">Excel na Prática</a><span><strong>Fundação Bradesco</strong><br>Aprenda com atividades práticas a elaborar e formatar planilhas, organizar informações e criar uma planilha de orçamento. Certificado gratuito após aprovação.</span></li>
+        <li><a href="https://www.ev.org.br/cursos/word-na-pratica" target="_blank" rel="noopener noreferrer">Word na Prática</a><span><strong>16 horas · Fundação Bradesco</strong><br>Pratique a criação e formatação de documentos para uso acadêmico, profissional e pessoal. Certificado gratuito após aprovação.</span></li>
       </ul>
     </div>
 
-    <div id="intermediario" class="tab-content">
+    <div id="intermediario" class="tab-content" role="tabpanel">
+      <h2>Aprimore suas habilidades</h2>
+      <p>Explore funções, recursos de formatação e ferramentas que ajudam a produzir materiais mais completos.</p>
       <ul class="course-list">
-        <li><a href="https://www.ev.org.br/cursos/microsoft-excel-2016-intermediario" target="_blank">Microsoft Excel 2016 - Intermediário</a></li>
-        <li><a href="https://www.ev.org.br/cursos/microsoft-word-2016-intermediario" target="_blank">Microsoft Word 2016 - Intermediário</a></li>
-        <li><a href="https://www.ev.org.br/cursos/preparando-dados-para-analise-microsoft-power-bi" target="_blank">Preparando Dados para Análise - Microsoft Power BI</a></li>
-        <li><a href="https://www.ev.org.br/cursos/modelando-dados-no-power-bi" target="_blank">Modelando Dados no Power BI</a></li>
+        <li><a href="https://www.ev.org.br/cursos/microsoft-excel-2016-intermediario" target="_blank" rel="noopener noreferrer">Microsoft Excel 2016 – Intermediário</a><span><strong>20 horas · Fundação Bradesco</strong><br>Aprenda a criar modelos de pastas de trabalho, utilizar funções e trabalhar com elementos gráficos. Curso gratuito com certificado após aprovação.</span></li>
+        <li><a href="https://www.ev.org.br/cursos/microsoft-word-2016-intermediario" target="_blank" rel="noopener noreferrer">Microsoft Word 2016 – Intermediário</a><span><strong>12 horas · Fundação Bradesco</strong><br>Aprofunde o uso de tabelas, imagens, gráficos, cabeçalhos, rodapés e formatação de páginas. Curso gratuito com certificado após aprovação.</span></li>
+        <li><a href="https://www.ev.org.br/cursos/powerpoint-na-pratica" target="_blank" rel="noopener noreferrer">PowerPoint na Prática</a><span><strong>Fundação Bradesco</strong><br>Aprenda a desenvolver apresentações mais organizadas e profissionais com recursos do PowerPoint. Confira a carga horária e os critérios de certificação na página do curso.</span></li>
+        <li><a href="https://www.ev.org.br/areas-de-interesse/produtividade" target="_blank" rel="noopener noreferrer">Catálogo de Produtividade – Fundação Bradesco</a><span>Veja outros cursos de Excel, Word, PowerPoint e ferramentas de produtividade disponíveis no catálogo oficial.</span></li>
       </ul>
     </div>
 
-    <div id="avancado" class="tab-content">
+    <div id="avancado" class="tab-content" role="tabpanel">
+      <h2>Domine recursos avançados</h2>
+      <p>Avance para ferramentas de análise, automação de tarefas e produção de documentos e apresentações profissionais.</p>
       <ul class="course-list">
-        <li><a href="https://www.ev.org.br/cursos/microsoft-excel-2016-avancado" target="_blank">Microsoft Excel 2016 - Avançado</a></li>
-        <li><a href="https://www.ev.org.br/cursos/microsoft-word-2016-avancado" target="_blank">Microsoft Word 2016 - Avançado</a></li>
-        <li><a href="https://www.ev.org.br/cursos/microsoft-powerpoint-2016-avancado" target="_blank">Microsoft PowerPoint 2016 - Avançado</a></li>
-        <li><a href="https://www.ev.org.br/cursos/visualizando-dados-no-power-bi" target="_blank">Visualizando Dados no Power BI</a></li>
-        <li><a href="https://www.ev.org.br/cursos/analise-de-dados-no-power-bi" target="_blank">Análise de Dados no Power BI</a></li>
+        <li><a href="https://www.ev.org.br/cursos/microsoft-excel-2016-avancado" target="_blank" rel="noopener noreferrer">Microsoft Excel 2016 – Avançado</a><span><strong>30 horas · Fundação Bradesco</strong><br>Explore tabelas dinâmicas, macros, funções financeiras e estatísticas, Solver, importação de dados e formulários. Curso gratuito com certificado após aprovação.</span></li>
+        <li><a href="https://www.ev.org.br/cursos/microsoft-word-2016-avancado" target="_blank" rel="noopener noreferrer">Microsoft Word 2016 – Avançado</a><span><strong>8 horas · Fundação Bradesco</strong><br>Aprenda a criar sumários, citações, bibliografias, índices, mala direta e revisar e proteger documentos. Curso gratuito com certificado após aprovação.</span></li>
+        <li><a href="https://www.ev.org.br/cursos/microsoft-powerpoint-2016-avancado" target="_blank" rel="noopener noreferrer">Microsoft PowerPoint 2016 – Avançado</a><span><strong>8 horas · Fundação Bradesco</strong><br>Utilize SmartArt, álbum de fotografias, tabelas, planilhas, slide mestre e recursos avançados para apresentações. Curso gratuito com certificado após aprovação.</span></li>
       </ul>
     </div>
+
+    <p class="course-note">Os cursos listados da Fundação Bradesco são gratuitos. Consulte a página oficial de cada curso para conferir requisitos, prazo, avaliação e condições de emissão do certificado, que podem variar conforme o formato do curso.</p>
   </main>
 
-  <button id="mobile-menu-fab" aria-label="Mostrar Menu">☰</button>
-
   <footer class="footer">
-    <p>&copy; 2025 Portal Informática. Todos os direitos reservados.</p>
+    <p>&copy; 2026 Portal Informática. Todos os direitos reservados.</p>
   </footer>
 
   <script>
-    function showTab(tabId) {
-      document.querySelectorAll('.tab-content').forEach(tab => {
-        tab.classList.remove('active');
-      });
+    function showTab(tabId, button) {
+      document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
       document.getElementById(tabId).classList.add('active');
-
       document.querySelectorAll('.tab-button').forEach(btn => {
         btn.classList.remove('active');
+        btn.setAttribute('aria-selected', 'false');
       });
-      event.currentTarget.classList.add('active');
+      button.classList.add('active');
+      button.setAttribute('aria-selected', 'true');
     }
-    
-    // Script JavaScript para fazer o FAB rolar a página para o topo
-    document.addEventListener('DOMContentLoaded', function() {
-        const fabButton = document.getElementById('mobile-menu-fab');
-        
-        if (fabButton) {
-            fabButton.addEventListener('click', function() {
-                window.scrollTo({
-                    top: 0,
-                    behavior: 'smooth' 
-                });
-            });
-        }
-    });
-
   </script>
+  <script src="js/site.js" defer></script>
 </body>
 </html>

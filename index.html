@@ -1,65 +1,63 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portal de Informática - Home</title>
-    <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portal comunitário com trilhas de aprendizado gratuitas em informática, qualidade de software e desenvolvimento." />
+  <title>Portal de Informática | Aprenda e evolua</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/areas.css" />
 </head>
 <body>
-    <header class="header">
-        <nav class="nav">
-            <a href="index.html" class="logo">Portal Informática</a>
-            <ul class="menu">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="cursos.html">Cursos</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
-    </header>
-
+<header class="header">
+  <nav class="nav" aria-label="Navegação principal">
+    <a href="index.html" class="logo">Portal Informática</a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <ul class="menu">
+      <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+      <li><a href="sobre.html" >Sobre</a></li>
+      <li><a href="cursos.html" >Informática</a></li>
+      <li><a href="qa.html" >QA</a></li>
+      <li><a href="dev.html" >DEV</a></li>
+      <li><a href="contato.html" >Contato</a></li>
+    </ul>
+  </nav>
+</header>
+  <main>
     <section class="hero">
-        <h1>Bem-vindo ao Portal de Informática</h1>
-        <p>Aprenda informática básica com vídeos e conteúdos gratuitos!</p>
-        <a href="cursos.html" class="btn">Explore os Cursos</a>
+      <h1>Conhecimento digital para todos</h1>
+      <p>Aprenda no seu ritmo com trilhas de informática, qualidade de software e desenvolvimento.</p>
+      <a href="#trilhas" class="btn">Conheça nossas áreas</a>
     </section>
-
-    <section class="features">
-        <div class="feature">
-            <h2>Conteúdo Gratuito</h2>
-            <p>Acesso fácil a materiais para aprender informática.</p>
-        </div>
-        <div class="feature">
-            <h2>Design Responsivo</h2>
-            <p>Funciona bem em computadores, tablets e celulares.</p>
-        </div>
-        <div class="feature">
-            <h2>Projeto Comunitário</h2>
-            <p>Projeto voluntário para promover a inclusão digital.</p>
-        </div>
+    <section class="features" id="trilhas">
+      <article class="feature">
+        <h2>Informática</h2>
+        <p>Desenvolva habilidades digitais, conheça ferramentas e aprenda os fundamentos da tecnologia.</p>
+        <a class="btn" href="cursos.html">Acessar Informática</a>
+      </article>
+      <article class="feature">
+        <h2>QA</h2>
+        <p>Aprenda qualidade de software, testes manuais, testes de API e automação.</p>
+        <a class="btn" href="qa.html">Conhecer QA</a>
+      </article>
+      <article class="feature">
+        <h2>Desenvolvimento (DEV)</h2>
+        <p>Comece pela lógica de programação e avance para web, linguagens e projetos práticos.</p>
+        <a class="btn" href="dev.html">Conhecer DEV</a>
+      </article>
     </section>
-
-    <button id="mobile-menu-fab" aria-label="Mostrar Menu">☰</button>
-
-    <footer class="footer">
-        <p>© 2025 Portal de Informática - Projeto Comunitário</p>
-    </footer>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const fabButton = document.getElementById('mobile-menu-fab');
-            
-            if (fabButton) {
-                fabButton.addEventListener('click', function() {
-                    // Rola a página suavemente de volta para o topo (onde o menu principal está)
-                    window.scrollTo({
-                        top: 0,
-                        behavior: 'smooth' 
-                    });
-                });
-            }
-        });
-    </script>
+    <section class="home-guide">
+      <div class="learning-subtitle"><span class="section-kicker">Seu ponto de partida</span><h2>Aprenda no seu ritmo. Um passo de cada vez.</h2><p>O portal foi organizado para ajudar você a encontrar um caminho, mesmo que esteja começando do zero.</p></div>
+      <div class="learning-steps"><article><span>01</span><h3>Escolha uma área</h3><p>Conheça Informática, QA ou Desenvolvimento e descubra qual assunto combina com seu objetivo.</p></article><article><span>02</span><h3>Comece pelo seu nível</h3><p>Leia a introdução, siga a sequência sugerida e escolha conteúdos adequados ao seu conhecimento.</p></article><article><span>03</span><h3>Estude e pratique</h3><p>Faça os cursos indicados, pratique o que aprendeu e avance gradualmente.</p></article></div>
+    </section>
+    <section class="area-container" style="margin-top:0">
+      <div class="area-note">
+        <h3>Um projeto comunitário</h3>
+        <p>O Portal reúne caminhos de aprendizado e materiais para aproximar a comunidade da tecnologia. A proposta é facilitar o acesso ao conhecimento e incentivar o desenvolvimento contínuo.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><p>© 2026 Portal de Informática - Projeto Comunitário</p></footer>
+  <script src="js/site.js" defer></script>
 </body>
 </html>
