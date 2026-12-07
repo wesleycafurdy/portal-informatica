@@ -38,9 +38,7 @@ a {
   font-size: 1.5rem;
 }
 
-.menu-toggle {
-    display: none;
-}
+.menu-toggle { display: none; border: 0; background: transparent; color: #fff; font-size: 1.7rem; cursor: pointer; }
 
 .menu {
   list-style: none;
@@ -201,4 +199,48 @@ a {
     .tab-button {
         width: 100%;
     }
+}
+
+@media (max-width: 768px) {
+  .nav { flex-wrap: wrap; }
+  .menu-toggle { display: block; }
+  .menu { display: none; flex-direction: column; width: 100%; gap: .35rem; padding-top: .8rem; }
+  .menu.is-open { display: flex; }
+  .menu li { width: 100%; text-align: center; }
+  .menu li a { display: block; padding: .75rem; }
+  #mobile-menu-fab { display: none !important; }
+}
+
+.course-list li span { display: block; margin-top: .35rem; color: #4b5563; font-size: .95rem; }
+
+/* Complementos da página de cursos */
+.content > .tab-content h2 {
+  color: #005f73;
+  margin: 0 0 .5rem;
+}
+
+.content > .tab-content > p {
+  margin-bottom: 1.25rem;
+}
+
+.course-list li span {
+  line-height: 1.6;
+}
+
+.course-note {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #e0f2f1;
+  border-left: 4px solid #0a9396;
+  border-radius: 6px;
+  font-size: .92rem;
+}
+
+@media (max-width: 768px) {
+  .nav { flex-wrap: wrap; }
+  .menu-toggle { display: block; }
+  .menu { display: none; flex-direction: column; width: 100%; gap: .35rem; padding-top: .8rem; }
+  .menu.is-open { display: flex; }
+  .menu li { width: 100%; text-align: center; }
+  .menu li a { display: block; padding: .75rem; }
 }

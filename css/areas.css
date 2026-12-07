@@ -1,0 +1,92 @@
+/* Estilos compartilhados pelas áreas de QA e Desenvolvimento. */
+.area-hero {
+  background: linear-gradient(135deg, #e0f2f1, #94d2bd);
+  color: #053742;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+.area-hero .eyebrow {
+  display: inline-block;
+  color: #005f73;
+  background: rgba(255,255,255,.7);
+  border-radius: 30px;
+  padding: .35rem .8rem;
+  font-size: .85rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.area-hero h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: .8rem; }
+.area-hero p { max-width: 760px; margin: 0 auto; font-size: 1.12rem; }
+.area-container { max-width: 1100px; margin: 2.5rem auto 4rem; padding: 0 1.25rem; }
+.area-intro { text-align: center; max-width: 780px; margin: 0 auto 2rem; }
+.area-intro h2 { color: #005f73; margin-bottom: .5rem; }
+.area-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.area-card {
+  background: #fff; border-radius: 14px; padding: 1.5rem;
+  box-shadow: 0 3px 12px rgba(0,0,0,.07); border-top: 4px solid #0a9396;
+}
+.area-card .level { color: #0a9396; font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
+.area-card h3 { color: #005f73; margin: .45rem 0 .6rem; }
+.area-card p { color: #4b5563; margin-bottom: .8rem; }
+.area-card ul { padding-left: 1.2rem; }
+.area-card li { margin: .35rem 0; }
+.area-note { background: #e0f2f1; border-radius: 12px; padding: 1.25rem 1.5rem; margin-top: 1.5rem; }
+.area-note h3 { color: #005f73; margin-bottom: .35rem; }
+.area-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+.area-links a { display: inline-block; background: #0a9396; color: #fff; padding: .7rem 1rem; border-radius: 24px; font-weight: 700; }
+.area-links a:hover { background: #005f73; }
+@media (max-width: 800px) { .area-grid { grid-template-columns: 1fr; } .area-hero { padding: 3rem 1rem; } }
+
+
+/* Catálogo de cursos externos */
+.course-section { margin-top: 2.5rem; }
+.course-section > h2 { color: #005f73; text-align: center; margin-bottom: .5rem; }
+.course-section > p { text-align: center; color: #4b5563; max-width: 780px; margin: 0 auto 1.5rem; }
+.external-course-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.external-course { background: #fff; border-radius: 12px; padding: 1.25rem; box-shadow: 0 3px 12px rgba(0,0,0,.06); display: flex; flex-direction: column; }
+.external-course h3 { color: #005f73; margin: .45rem 0; }
+.external-course p { color: #4b5563; margin-bottom: .75rem; }
+.course-meta { display: flex; flex-wrap: wrap; gap: .4rem; margin: .25rem 0 .85rem; }
+.course-tag { display: inline-block; background: #e0f2f1; color: #005f73; border-radius: 20px; padding: .25rem .6rem; font-size: .78rem; font-weight: 700; }
+.course-link { display: inline-block; margin-top: auto; align-self: flex-start; background: #0a9396; color: #fff !important; padding: .65rem .95rem; border-radius: 24px; font-weight: 700; }
+.course-link:hover { background: #005f73; }
+.course-disclaimer { margin-top: 1rem; font-size: .9rem; color: #5b6470; }
+@media (max-width: 800px) { .external-course-grid { grid-template-columns: 1fr; } }
+
+/* Introduções educativas compartilhadas pelas trilhas */
+.learning-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(250px, .9fr);
+  gap: 1.5rem;
+  align-items: stretch;
+  background: #fff;
+  border-radius: 16px;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  margin: 0 0 2.25rem;
+  box-shadow: 0 3px 14px rgba(0,0,0,.06);
+  border: 1px solid rgba(0,95,115,.08);
+}
+.learning-copy h2 { color: #005f73; font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.25; margin: .35rem 0 .85rem; }
+.learning-copy p { color: #4b5563; margin: 0 0 .8rem; }
+.learning-copy p:last-child { margin-bottom: 0; }
+.section-kicker { color: #0a9396; text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; font-weight: 800; }
+.learning-highlight { background: #eaf6f3; border-radius: 12px; padding: 1.25rem; }
+.learning-highlight h3 { color: #005f73; margin-bottom: .7rem; }
+.learning-highlight ul { padding-left: 1.2rem; color: #36545a; }
+.learning-highlight li { margin: .45rem 0; }
+.learning-subtitle { text-align: center; max-width: 760px; margin: 0 auto 1.25rem; }
+.learning-subtitle h2 { color: #005f73; font-size: clamp(1.35rem, 3vw, 1.8rem); margin: .25rem 0 .35rem; }
+.learning-subtitle p { color: #5b6470; }
+.learning-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0 0 2.5rem; }
+.learning-steps article { background: #fff; border-radius: 12px; padding: 1.25rem; box-shadow: 0 2px 10px rgba(0,0,0,.05); border: 1px solid rgba(0,95,115,.08); }
+.learning-steps article > span { display: inline-flex; width: 2rem; height: 2rem; border-radius: 50%; align-items: center; justify-content: center; background: #0a9396; color: #fff; font-weight: 800; font-size: .85rem; }
+.learning-steps h3 { color: #005f73; margin: .65rem 0 .35rem; font-size: 1.05rem; }
+.learning-steps p { color: #59636e; font-size: .95rem; }
+.home-guide { max-width: 1100px; padding: 0 1.25rem; margin: 0 auto 2.5rem; }
+.informatica-intro { margin-top: 2rem; }
+@media (max-width: 800px) {
+  .learning-intro { grid-template-columns: 1fr; }
+  .learning-steps { grid-template-columns: 1fr; }
+}
