@@ -15,7 +15,7 @@ const db = getFirestore(app);
 
 const form = document.getElementById("form-contato");
 
-form.addEventListener("submit", async (e) => {
+if (form) form.addEventListener("submit", async (e) => {
   e.preventDefault();
 
   const nome = form.nome.value.trim();
